@@ -39,6 +39,20 @@ If your shell reports that it cannot find the rspec binary, it may be necessary 
 
     rbenv rehash
 
+## Running an exercise sequence
+
+From the repository root, run all specs in a sequence with:
+
+    make test
+
+The default sequence is `ruby_basics/7_hashes`. Choose a different sequence by
+setting `EXERCISE` to its path:
+
+    make test EXERCISE=ruby_basics/6_arrays
+
+RSpec runs the specs sequentially and prints their documentation-format output
+in the terminal.
+
 ## Usage
 
 Each directory contains a read me with instructions for the exercises within them.
